@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'widgets/custom_card.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -34,7 +35,21 @@ class HomeScreen extends StatelessWidget {
                       color: Colors.white,
                     ),
                   ),
+                  const SizedBox(height: 20),
+
+                  // Aquí usamos CustomCard
+                  CustomCard(
+                    title: "Noticias de hoy",
+                    subtitle:
+                        "Maduro y Trump intercambian gestos de guerra: ¿hasta dónde llegarán?",
+                  ),
+                  const SizedBox(height: 20),
+                  CustomCard(
+                    title: "Actualización de perfil",
+                    subtitle: "Recuerda actualizar tu información personal.",
+                  ),
                   const SizedBox(height: 30),
+
                   const Text(
                     "Únete Hoy",
                     style: TextStyle(
